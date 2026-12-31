@@ -11,3 +11,7 @@ Windows 10/11 64 bits. Python e Tcl/Tk incluídos. Instalação para o usuário 
 SHA-256 do instalador: `5fc6d55d9cee1c013af6516ea28c2ac1efb8c29c770edee2d858aaeef78b3be3`
 
 O instalador preserva as versões já existentes. O painel administrativo ainda não está disponível.
+
+## Atualização disponível: 0.12.3 Alpha
+
+Novo ícone Z3D PC Manager; análise de saúde do sistema com indicador de progresso, relatório e recomendações. Para atualizar a instalação existente, abra **Atualizações > Verificar atualizações > Instalar atualização** e, após a conclusão, clique em Abrir nova versão. A versão 0.12.1 continua disponível como instalador inicial para testes.
